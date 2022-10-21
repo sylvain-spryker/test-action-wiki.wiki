@@ -1,6 +1,5 @@
-test Fri Oct 21 14:35:56 UTC 2022
+test Fri Oct 21 14:40:51 UTC 2022
 # output internal
-
 ```
 some_permalink1 = "https://some.url/1233432423"
 some_permalink2 = "https://some.url/uhfewiufhewiuhriewu"
@@ -31,5 +30,4 @@ some_permalink3 = "https://some.url/kjfdiewuhfe997ref"
     "name" = "Ping something"
     "query" = "SELECT count(*) FROM somthing FACET something WHERE result != 'SUCCESS'"
   }
-}
-```
+}```
