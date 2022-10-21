@@ -1,4 +1,5 @@
-test Fri Oct 21 14:35:56 UTC 2022\n# output internal
+test Fri Oct 21 14:35:56 UTC 2022
+# output internal
 
 ```
 some_permalink1 = "https://some.url/1233432423"
